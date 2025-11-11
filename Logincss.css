@@ -1,0 +1,77 @@
+
+/* Background */
+.auth-container {
+  background: linear-gradient(to bottom right, #bbdefb, #90caf9); /* light blue theme */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Card */
+.auth-box {
+  background: #ffffff;
+  width: 380px;
+  /* padding: 40px 35px; increased padding */
+  border-radius: 14px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+  padding: 60px;
+}
+
+/* Heading */
+.auth-box h2 {
+  margin-bottom: 30px;
+  color: #0a3d91;
+  font-weight: 600;
+}
+
+/* Input Fields */
+.auth-box input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #64b5f6;
+  outline: none;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+.auth-box input:focus {
+  border-color: #1e88e5;
+  box-shadow: 0 0 5px rgba(30,136,229,0.6);
+}
+
+/* Button */
+.btn-auth {
+  width: 100%;
+  padding: 14px;
+  background-color: #1e88e5; /* soft bright blue */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 18px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.25s ease;
+}
+
+.btn-auth:hover {
+  background-color: #1565c0;
+}
+
+/* Toggle text */
+.toggle-text {
+  color: #0a3d91;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: 0.2s;
+}
+
+.toggle-text:hover {
+  text-decoration: underline;
+}
